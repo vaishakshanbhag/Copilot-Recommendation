@@ -1,0 +1,239 @@
+🧰 Week 0 — Environment & Essentials (one‑time setup)
+Stack: Linux or WSL2 • Docker • Git/GitHub • Python 3.11+ • VS Code
+Do:
+
+Install Docker Desktop (or podman), create first image + container
+Set up a Python virtualenv; verify pip, poetry/uv
+Create a private repo to track your labs and capstones (portfolio)
+
+Learn (Free):
+
+Docker Docs “Get Started”, GitHub Hello World
+VS Code “Python in VS Code” quickstart
+
+
+PHASE 1 — Skills Track (Months 1–6)
+🎯 Core outcome
+Be able to design and build moderate‑complexity automations that combine workflows, RPA, AI, and data using open‑source.
+
+📅 Month 1 — IA Fundamentals, BPMN, & Workflow Automation (Open‑source)
+Primary tools:
+
+BPMN & Workflow: Camunda 7 CE / Flowable / n8n (source‑available) / Node‑RED
+Process notation: BPMN 2.0
+
+You’ll learn:
+
+When to use BPMN/state machines vs RPA vs APIs vs data pipelines
+Orchestrating business steps with BPMN or low‑code flows (n8n/Node‑RED)
+Building event‑driven flows and retries, error paths
+
+Hands‑on labs:
+
+Build an approval workflow (email → form → approval → Slack/Teams webhook) in n8n/Node‑RED
+Model the same flow in Camunda/Flowable using BPMN gateways, timers, and service tasks
+
+Udemy (paid first):
+
+Search “BPMN 2.0” and “Camunda/Flowable” (pick 4.5★+ with labs)
+“Node‑RED” or “n8n” automation courses (choose latest versions)
+
+Free:
+
+Camunda/Flowable Getting Started Guides
+n8n Academy, Node‑RED Essentials (YouTube)
+
+
+📅 Month 2 — Open‑source RPA + Browser/Desktop Automation
+Primary tools:
+
+Robot Framework (+ RPA Framework libraries)
+Playwright (for reliable browser automation)
+(Optional) TagUI / Robocorp (open core) for additional RPA patterns
+
+You’ll learn:
+
+Structuring bots, credentials, secrets, retries, idempotency
+Selecting locators, handling dynamic pages, file I/O, email, Excel/PDF ops
+When to use headless browser vs API
+
+Hands‑on labs:
+
+Build a browser bot that reads a CSV, performs lookups on a website, and stores results in a DB/CSV
+Add email ingestion + error notifications via webhooks
+
+Udemy:
+
+“Robot Framework” (look for courses covering RPA Framework + Playwright library)
+“Playwright with Python” (end‑to‑end testing/automation)
+
+Free:
+
+Robot Framework user guide & RPA Framework docs
+Microsoft Playwright Python docs
+
+
+📅 Month 3 — Applied AI for Automation (Open‑source LLMs & OCR)
+Primary tools:
+
+LangChain / LlamaIndex (open‑source orchestration)
+Ollama (local LLM runner) + models (e.g., Llama, Mistral)
+Tesseract OCR, layoutparser for document parsing
+
+You’ll learn:
+
+Retrieval‑Augmented Generation (RAG) for process steps
+Building AI steps inside workflows/bots (prompting, grounding, evaluation)
+OCR → structure extraction → hand‑offs into workflows
+
+Hands‑on labs:
+
+Create an email triage service: classify → route → auto‑respond for simple cases
+Build an invoice/ID extractor: OCR → field extraction → validation → push to DB
+
+Udemy:
+
+“LangChain with Python and LLMs” (pick a recent, project‑based course)
+“RAG applications with Python” (choose one with vector DB demos)
+
+Free/Internal:
+
+Your internal guides on open‑source LLM frameworks (LlamaIndex, Llama) and PrivateGPT are great for hands‑on local LLMs; use them as a companion while you prototype. See Leading Generative AI Frameworks for Developers v1 and Guide for Installing and Configuring PrivateGPT - An Open-Source Alternative to ChatGPT. [Leading Ge...elopers v1 | PDF], [Guide for...to ChatGPT | PDF]
+
+
+✅ Checkpoint at end of Month 3: If you ever want to blend in a commercial tool, we can compare Power Platform vs UiPath vs pure OSS. Till then, stay OSS‑first.
+
+
+📅 Month 4 — Process Mining + Data Analytics for Automation Insights
+Primary tools:
+
+PM4Py (Python process mining) / ProM (academic OSS)
+Apache Superset or Metabase (dashboards)
+Pandas + duckdb for fast local analytics
+
+You’ll learn:
+
+Event logs, conformance checking, bottleneck analysis
+Turn mining insights into automation opportunities
+Build ops dashboards for cycle‑time/SLAs
+
+Hands‑on labs:
+
+Create a synthetic Purchase‑to‑Pay event log; analyze with PM4Py
+Publish a Superset/Metabase dashboard (lead times, rework loops)
+
+Udemy:
+
+“Process Mining with Python/PM4Py” (if unavailable, use Coursera below)
+“Apache Superset” / “Metabase” fundamentals (project‑based)
+
+Coursera (free audit):
+
+“Process Mining: Data Science in Action” (Wil van der Aalst)
+
+
+📅 Month 5 — Integrations, APIs & Orchestration (Engineer‑lite)
+Primary tools:
+
+FastAPI (build simple service endpoints)
+Apache Kafka (event streaming) or RabbitMQ
+Apache Airflow (job/workflow orchestration) OR Prefect (open core)
+
+You’ll learn:
+
+Designing API‑first steps in automations; webhooks vs polling
+Event‑driven patterns (sagas, outbox, retries)
+Scheduling, backfills, SLAs, alerts in orchestration
+
+Hands‑on labs:
+
+Build a FastAPI service the bots/workflows call for validation/scoring
+Orchestrate a nightly automation DAG in Airflow (status emails, retries)
+Use Kafka or RabbitMQ to decouple a multi‑step process
+
+Udemy:
+
+“Apache Kafka Series (by Stéphane Maarek)” (gold‑standard intro) [Complete G...Beginners | Viva Learning]
+“FastAPI — project‑based” and “Apache Airflow — hands‑on” (pick recent, high‑rated)
+Internal option: your Viva Learning catalog already includes multiple Apache Airflow and Kafka courses you can launch directly. [Data Engin...he Airflow | Viva Learning], [Apache Air...l Training | Viva Learning], [Apache Kaf...ng Started | Viva Learning], [Apache Kaf...plications | Viva Learning]
+
+Free:
+
+Astronomer Academy (Airflow)
+FastAPI official docs tutorials
+
+
+📅 Month 6 — Capstones & Portfolio (End‑to‑End OSS Solutions)
+Choose 2–3 capstones (production‑ish):
+
+Customer Support Automation: Rasa bot (FAQ + handoff) → n8n workflow → FastAPI microservice → Superset KPIs
+Finance Invoice Processing: Tesseract + layoutparser → LangChain validation → Robot Framework escalations → Airflow backfills
+Employee Onboarding: Camunda/Flowable BPMN → email/document steps → directory integration → status dashboards
+Process Mining to Roadmap: PM4Py analysis → findings → automation backlog & ROI model
+
+Deliverables:
+
+Source in GitHub (redact secrets)
+README with architecture diagram (draw.io/Mermaid)
+Short loom‑style demo video
+“If we scaled this” section (ops, monitoring, SLOs)
+
+
+PHASE 2 — Role Track (Months 7–9)
+Goal: Move from “builder” to Automation Architect / IA Leader using open‑source standards.
+
+📅 Month 7 — Architecture Patterns, Security, Governance (OSS)
+Topics:
+
+Selecting the right pattern: BPMN vs RPA vs API vs Event vs Orchestration
+Security & identity: OAuth2/OIDC with Keycloak, secrets management
+Policy/guardrails: Open Policy Agent (OPA) basics
+Observability: OpenTelemetry → Prometheus + Grafana
+
+Artifacts to produce:
+
+Reference architecture for an IA platform (with substitutions: Camunda/Flowable + Robot Framework + n8n + FastAPI + Kafka + Airflow)
+Security blueprint (Keycloak realms/clients, token flows)
+Observability plan (traces/metrics/logs)
+
+Udemy / Free:
+
+“Keycloak in practice” (Udemy) or Keycloak docs + “Awesome Keycloak”
+“OpenTelemetry” intro talks (CNCF/YouTube), Prometheus & Grafana quickstarts
+
+
+📅 Month 8 — Operating Model, CoE‑Lite & Value Tracking (OSS)
+Topics:
+
+Intake → triage → discovery → business case (ROI, payback, risk)
+Lightweight Center of Enablement for OSS (standards, templates, QA)
+Versioning & releases (GitHub Actions), IaC for your stack (Docker Compose/k8s manifests)
+Costing OSS (infra, skills, support) and when to add paid support
+
+Artifacts:
+
+Automation playbook (templates for discovery, design, test, deploy, run)
+Value dashboard (Superset/Metabase): cycle time saved, error rate reduced
+Backlog with MoSCoW + benefits mapping
+
+
+📅 Month 9 — Architect Portfolio, Demos & Interview Readiness
+Create:
+
+3–5 case studies (one page each) from your Month 6 capstones
+A slide deck with the reference architecture, security, observability
+A live demo environment (docker‑compose) to showcase end‑to‑end IA
+ADR (Architecture Decision Records) samples for key choices (e.g., BPMN engine, RPA tool, vector DB)
+
+Mock interviews / review:
+
+Explain trade‑offs: Camunda vs Flowable, Robot Framework vs TagUI/Robocorp, Airflow vs Prefect, Kafka vs RabbitMQ, Superset vs Metabase
+Whiteboard a new process: discover → design → mine → automate → measure
+
+
+📚 Your internal learning assets you can reuse
+
+Airflow & Kafka courses available in Viva Learning (LinkedIn Learning) within your tenant (handy for Month 5). [Data Engin...he Airflow | Viva Learning], [Apache Air...l Training | Viva Learning], [Apache Kaf...ng Started | Viva Learning], [Apache Kaf...plications | Viva Learning]
+Internal primers on open‑source GenAI frameworks and local LLM setup—helpful in Month 3 (LLama/LlamaIndex/PrivateGPT). See Leading Generative AI Frameworks for Developers v1 and Guide for Installing and Configuring PrivateGPT - An Open-Source Alternative to ChatGPT. [Leading Ge...elopers v1 | PDF], [Guide for...to ChatGPT | PDF]
+
+(I didn’t find a company‑specific “open‑source automation learning plan” document; if you want me to align this to any preferred internal OSS stack or policies, point me to a file or I can search again with your team’s repositories.) [DE Training Pathways | PDF]
