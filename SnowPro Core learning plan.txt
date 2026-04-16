@@ -1,0 +1,276 @@
+✅ Conservative (1 hour/day only)
+✅ Leave‑aware (no study on your vacation days)
+✅ Beginner‑friendly but exam‑complete
+✅ Easy to save (clean, numbered day plan)
+
+This is copy‑paste ready for Notes / OneNote / Notion.
+
+✅ Ground Rules (Locked)
+
+1 hour per study day
+No study on leave days
+
+18–21 April
+30 April–10 May
+
+
+Weekdays = Weekends (same effort)
+Target: SnowPro Core
+Your level: Used basics (SELECT, CREATE TABLE)
+
+
+✅ Total Plan Structure
+
+30 study days (safe & conservative)
+Split into:
+
+Learning
+Reinforcement
+Revision
+Mock‑exam thinking
+
+
+
+You will not rush, and you will not over‑study.
+
+📅 DAY‑WISE LEARNING PLAN (1 Hour Each)
+🔹 Phase 1: Snowflake Foundations & Architecture (Days 1–6)
+Day 1
+
+What Snowflake is (cloud data platform vs traditional DB)
+Key benefits: separation of storage & compute
+Terminology: account, database, schema, warehouse
+
+Day 2
+
+Snowflake architecture layers:
+
+Storage
+Compute
+Cloud services
+
+
+Why this design matters
+
+Day 3
+
+Query lifecycle (high level)
+How Snowflake handles concurrency
+Why multiple users don’t block each other
+
+Day 4
+
+Virtual warehouses: what they are & why they exist
+Warehouse size concept (XS → XL)
+
+Day 5
+
+Scaling concepts:
+
+Scale up vs scale out
+Multi‑cluster warehouses (conceptual)
+
+
+
+Day 6
+
+Architecture revision
+Typical exam traps (warehouse ≠ database)
+5–10 self‑test questions (mentally)
+
+
+🔹 Phase 2: Databases, Schemas & Storage (Days 7–11)
+Day 7
+
+Object hierarchy: database → schema → table
+Permanent vs Transient vs Temporary tables
+
+Day 8
+
+Micro‑partitions (concept only)
+How Snowflake stores data automatically
+
+Day 9
+
+Time Travel:
+
+What it is
+When it works
+When it doesn’t
+
+
+
+Day 10
+
+Fail‑safe:
+
+Purpose
+Difference from Time Travel
+
+
+Common misunderstandings
+
+Day 11
+
+Zero‑copy cloning:
+
+How it works
+Why it’s fast
+
+
+Revision + scenario thinking
+
+
+🔹 Phase 3: Virtual Warehouses & Performance (Days 12–17)
+Day 12
+
+Warehouse states: running, suspended
+Auto‑suspend & auto‑resume (why critical)
+
+Day 13
+
+Performance vs cost trade‑offs
+Choosing correct warehouse size
+
+Day 14
+
+Concurrency scenarios
+BI dashboards vs ETL workloads
+
+Day 15
+
+Multi‑cluster warehouse:
+
+When to use
+When NOT to use
+
+
+
+Day 16
+
+Credit consumption basics
+What consumes credits vs what doesn’t
+
+Day 17
+
+Warehouse revision
+Exam‑style scenarios (performance complaints)
+
+
+🔹 Phase 4: Data Loading & Movement (Days 18–21)
+Day 18
+
+Data loading overview
+COPY INTO concept
+
+Day 19
+
+Stages:
+
+Internal stage
+External stage
+
+
+Why cloud storage is preferred
+
+Day 20
+
+File formats (CSV, JSON, Parquet – concept)
+Error handling basics
+
+Day 21
+
+Snowpipe (conceptual)
+Batch vs continuous loading
+Revision
+
+
+🔹 Phase 5: Security & Access Control (Days 22–26) ✅ VERY IMPORTANT
+Day 22
+
+Snowflake security model overview
+Role‑based access control (RBAC)
+
+Day 23
+
+Roles vs Users
+System‑defined roles
+
+Day 24
+
+Privileges vs Ownership
+GRANT concepts
+
+Day 25
+
+Role hierarchy & inheritance
+Future grants (concept)
+
+Day 26
+
+Security exam traps
+Scenario‑based thinking
+
+
+🔹 Phase 6: Sharing, Monitoring & Cost (Days 27–29)
+Day 27
+
+Secure data sharing
+Reader accounts
+Why no data is copied
+
+Day 28
+
+Monitoring:
+
+Query history
+Account usage (concept)
+
+
+Resource monitors
+
+Day 29
+
+Cost governance
+Preventing runaway spend
+Responsibility model
+
+
+🔹 Phase 7: Final Revision & Exam Readiness (Day 30)
+Day 30
+
+Full revision (all phases)
+Focus on:
+
+Architecture
+Warehouses
+Security
+
+
+Exam mindset:
+
+“Best answer” vs “possible answer”
+
+
+
+
+✅ How to Use This Daily (Important)
+Each 1‑hour session:
+
+~40 min learning
+~20 min:
+
+Revising yesterday
+Thinking through “why this matters”
+
+
+
+No cramming. No pressure.
+
+✅ Reality Check (Confidence)
+If you follow this exact plan:
+
+You will cover 100% of SnowPro Core scope
+You will avoid common failure areas
+You will be exam‑ready without stress
+
